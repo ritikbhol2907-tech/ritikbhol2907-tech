@@ -42,6 +42,7 @@
 | [**Cyber Defense Module 1**](https://cyber-defense-module-1-website.vercel.app) | Interactive cyber-security learning environment with 5 chapters, 28 topics & an exam arena | React · TypeScript · GSAP |
 | [**The Great Debate**](https://the-great-debate-three.vercel.app) | 1v1 debate competition website | React · CSS |
 | [**Sell-A-Random-Idea**](https://github.com/ritikbhol2907-tech/Sell-A-Random-Idea) | A playful project turning random ideas into pitches | JavaScript |
+| [**SEM 3 Study Hub**](https://github.com/ritikbhol2907-tech/sem3-study-hub) | Static study hub for Semester III CSE (Cyber Security): unit notes, syllabus weightage, search, KaTeX math & revision checklists | HTML · CSS · Vanilla JS |
 
 ---
 
